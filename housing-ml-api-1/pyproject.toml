@@ -1,0 +1,21 @@
+[tool]
+name = "housing-ml-api"
+version = "0.1.0"
+description = "A housing machine learning API"
+authors = ["Your Name <your.email@example.com>"]
+license = "MIT"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+dependencies = {
+    "requests" = "^2.25.1",
+    "flask" = "^1.1.2",
+    "numpy" = "^1.19.5",
+    "pandas" = "^1.1.5"
+}
+
+[tool.poetry.dev-dependencies]
+pytest = "^6.2.1"
